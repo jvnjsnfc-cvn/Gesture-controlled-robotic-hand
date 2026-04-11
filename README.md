@@ -26,4 +26,4 @@ To run this project, you will need:
 1. Clone this repository:
    ```bash
    git clone [https://github.com/jvnjsnfc-cvn/https://github.com/jvnjsnfc-cvn/Gesture-controlled-robotic-hand.git](https:/jvnjsnfc-cvn/github.com//Gesture-controlled-robotic-hand.git)
-Sample video: [file:///D:/PyCharmMiscProject/Hand%20Tracking%20Video2.mp4]
+
